@@ -1,0 +1,43 @@
+<Window x:Class="AppWrapper.ConfigTool.OverlayRectWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        SizeToContent="Manual">
+    <Window.Resources>
+        <DropShadowEffect x:Key="DropShadow" Color="Black" BlurRadius="3" ShadowDepth="1"/>
+    </Window.Resources>
+    <Grid>
+        <!-- 半透明红色背景 -->
+        <Border Background="#55FF0000" BorderBrush="Red" BorderThickness="2" CornerRadius="0">
+            <Grid>
+                <!-- 中心提示文字 -->
+                <TextBlock Text="拖拽移动&#x0a;拖拽边角调整大小"
+                           HorizontalAlignment="Center" VerticalAlignment="Center"
+                           Foreground="White" FontSize="11" FontWeight="Bold"
+                           TextAlignment="Center"
+                           Effect="{StaticResource DropShadow}"/>
+
+                <!-- 右下角调整大小的手柄 -->
+                <Thumb x:Name="ResizeThumb"
+                       Width="16" Height="16"
+                       HorizontalAlignment="Right"
+                       VerticalAlignment="Bottom"
+                       Cursor="SizeNWSE"
+                       DragDelta="ResizeThumb_DragDelta">
+                    <Thumb.Template>
+                        <ControlTemplate>
+                            <Grid Background="Transparent">
+                                <Path Data="M 0,16 L 16,0 L 16,16 Z" Fill="#CCFF0000"/>
+                            </Grid>
+                        </ControlTemplate>
+                    </Thumb.Template>
+                </Thumb>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

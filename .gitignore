@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+AppWrapper/Assets/*.png
+AppWrapper/Assets/*.jpg
+.DS_Store

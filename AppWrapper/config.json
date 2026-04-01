@@ -1,0 +1,19 @@
+{
+  "targetExePath": "C:\\path\\to\\your\\target.exe",
+  "targetExeArgs": "",
+  "splash": {
+    "imagePath": "Assets/splash.png",
+    "durationSeconds": 3,
+    "fadeOutSeconds": 0.5
+  },
+  "logoOverlays": [
+    {
+      "imagePath": "Assets/logo.png",
+      "width": 150,
+      "height": 50,
+      "marginLeft": 2,
+      "marginTop": 2,
+      "backgroundColor": "#FFFFFF"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<Window x:Class="AppWrapper.LogoOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Focusable="False"
+        ResizeMode="NoResize"
+        SizeToContent="Manual">
+    <Grid x:Name="OverlayGrid">
+        <Image x:Name="LogoImage"
+               Stretch="Fill"
+               HorizontalAlignment="Stretch"
+               VerticalAlignment="Stretch" />
+    </Grid>
+</Window>
